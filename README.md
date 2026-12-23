@@ -17,7 +17,7 @@ With experience in designing and implementing backend and database systems, I am
 -   I am a skilled problem solver who is always looking for new and innovative solutions to complex challenges.
 -   I am excited about the opportunity to work and contribute my expertise to a dynamic and fast-paced team.
 
-Please visit my [website](https://tranmq.vercel.app) to explore more about myself and my personal projects.
+Please visit my [website](https://minhtq.vercel.app) to explore more about myself and my personal projects.
 
 ## Currently, I'm
 
