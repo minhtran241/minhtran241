@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+<title>F1 of students with 6, 8 and 10 layers, with and without pretrained weights (Table 3)</title>
+<path fill="#fff1ec" d="M0 0h320v200H0z"/>
+<path fill="#ff7a5c" d="M34 35.7h32v140.3h-32z"/><path fill="#1d1011" d="M70 127.2h32v48.8h-32z"/>
+<path fill="#ff7a5c" d="M126 33.9h32v142.1h-32z"/><path fill="#1d1011" d="M162 124.5h32v51.5h-32z"/>
+<path fill="#ff7a5c" d="M218 32.9h32v143.1h-32z"/><path fill="#1d1011" d="M254 125.0h32v51.0h-32z"/>
+<path fill="none" stroke="#1d1011" stroke-width="4" d="M20 178h280"/>
+</svg>

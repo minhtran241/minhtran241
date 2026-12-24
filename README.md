@@ -1,143 +1,66 @@
-<!-- <p align="center"> -->
-<!-- <img src="https://readme-typing-svg.herokuapp.com?font=Kanit&center=true&vCenter=true&duration3000&color=40C463&size=40&height=100&width=800&lines=I'm+Minh+Tran;Backend+Developer;Data+Engineer;GVSU+CIS+Student;Welcome+to+my+profile!">
-</p> -->
+<a href="https://minhtran241.github.io">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/banner-narrow.svg">
+    <img src="assets/banner.svg" alt="I study whether machine learning holds up outside the benchmark." width="100%">
+  </picture>
+</a>
 
-<!-- <hr style="width:100%;text-align:left;margin-left:0;"> -->
+I work on coding agents: what they may run, how they share work, when they are stuck, and how to measure them fairly. My papers range from model compression to computer vision and edge computing, and I am open to other problems in machine learning.
 
-# 👋🏻 Hi, I'm Minh Tran
+[Website](https://minhtran241.github.io) · [Google Scholar](https://scholar.google.com/citations?user=EiLVS6UAAAAJ) · [LinkedIn](https://www.linkedin.com/in/tranmiq) · [ORCID](https://orcid.org/0009-0008-9607-0834)
 
-## About me
+## Does it hold up?
 
-**Backend Developer** with a background in Computer and Information Science, I am passionate about building **high-performance backend and database architectures**.
-
-With experience in designing and implementing backend and database systems, I am well-versed in technologies such as _JavaScript_, _Python_, _Golang_ modern frameworks; _messages queue_, and _database technologies_, which I have used to develop and optimize architectures and systems.
-
--   I have a track record of _collaborating with cross-functional teams_ to identify and solve problems while _ensuring data quality and integrity_.
--   I am well-versed in the _Scrum methodology_ and have experience in working with remote teams.
--   I am a skilled problem solver who is always looking for new and innovative solutions to complex challenges.
--   I am excited about the opportunity to work and contribute my expertise to a dynamic and fast-paced team.
-
-Please visit my [website](https://minhtran241.github.io) to explore more about myself and my personal projects.
-
-## Currently, I'm
-
--   In Computer and Information Science major at Grand Valley State university.
--   Backend, system design freelancer.
--   Exploring data processing, data engineering.
--   Let's talk about your next project to see how I could help; contracting positions considered too.
-
-**Feel free to get in touch to talk about your next project and how I can help you.**
-
-## I love to work with
-
-<div align="center">
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/Javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)&nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)&nbsp;
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)&nbsp;
-![Nodejs](https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white)&nbsp;
-![Fastify](https://img.shields.io/badge/-fastify.js-05122A?style=flat-square&logo=fastify&color=white&logoColor=black)&nbsp;
-![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB)&nbsp;
-![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white)&nbsp;
-![Fiber](https://img.shields.io/badge/Fiber-00ADD8?style=flat-square&logo=go&logoColor=white)&nbsp;
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)&nbsp;
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white)
-![SpringBoot](https://img.shields.io/badge/Springboot-6DB33F?style=flat-square&logo=springboot&logoColor=white)&nbsp;
-![Quarkus](https://img.shields.io/badge/Quarkus-07405E?style=flat-square&logo=quarkus&logoColor=white)&nbsp;
-![Vaadin](https://img.shields.io/badge/-Vaadin-05122A?style=flat-square&logo=vaadin&color=46a2f1&logoColor=white)&nbsp;
-![gRPC](https://img.shields.io/badge/gRPC-38B2AC?style=flat-square&logo=gRPC&logoColor=white)&nbsp;
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-20232A?style=flat-square&logo=apachekafka&logoColor=white)&nbsp;
-![RabbitMQ](https://img.shields.io/badge/Rabbit%20MQ-F79114?style=flat-square&logo=RabbitMQ&logoColor=white)&nbsp;
-![GraphQL](https://img.shields.io/badge/GraphQL-E23744?style=flat-square&logo=graphql&logoColor=white)&nbsp;
-![Strapi](https://img.shields.io/badge/Strapi-626CD9?style=flat-square&logo=Strapi&logoColor=white)&nbsp;
-![Expo](https://img.shields.io/badge/-Expo-05122A?style=flat-square&logo=expo&color=white&logoColor=black)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)&nbsp;
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?&style=flat-square&logo=redis&logoColor=white)&nbsp;
-![SQlite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)&nbsp;
-![Solidity](https://img.shields.io/badge/Solidity-white?style=flat-square&logo=solidity&logoColor=363636)&nbsp;
-![Web3.js](https://img.shields.io/badge/Web3.js-white?style=flat-square&logo=web3.js&logoColor=F16822)&nbsp;
-![Ethereum](https://img.shields.io/badge/Ethereum-white?style=flat-square&logo=ethereum&logoColor=3C3C3D)&nbsp;
-![Selenium](https://img.shields.io/badge/-Selenium-%43B02A?style=flat-square&logo=selenium&logoColor=white)&nbsp;
-![Scrapy](https://img.shields.io/badge/-Scrapy-%43B02A?style=flat-square&logo=scrapy&logoColor=white)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)&nbsp;
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat-square&logo=bootstrap&logoColor=white)&nbsp;
-![NPM](https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white)&nbsp;
-![Yarn](https://img.shields.io/badge/Yarn-1287B1?style=flat-square&logo=yarn&logoColor=white)&nbsp;
-![JWT](https://img.shields.io/badge/Json%20Web%20Tokens-323330?style=flat-square&logo=json-web-tokens&logoColor=pink)&nbsp;
-![OpenSSL](https://img.shields.io/badge/-OpenSSL-05122A?style=flat-square&logo=openssl&color=B1361E)&nbsp;
-![Axios](https://img.shields.io/badge/-Axios-05122A?style=flat-square&logo=axios&color=black)&nbsp;
-![Lodash](https://img.shields.io/badge/-Lodash-05122A?style=flat-square&logo=lodash&color=blue&logoColor=white)&nbsp;
-![Socket.io](https://img.shields.io/badge/-Socket.io-05122A?style=flat-square&logo=Socket.io&color=white&logoColor=black)&nbsp;
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat-square&logo=swagger&logoColor=white)&nbsp;
-![JSON](https://img.shields.io/badge/-JSON-05122A?style=flat-square&logo=json&color=white&logoColor=black)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/Github-%23121011.svg?style=flat-square&logo=github&logoColor=white)&nbsp;
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)&nbsp;
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=Twilio&logoColor=white)&nbsp;
-![Mailgun](https://img.shields.io/badge/Mailgun-F22F46?style=flat-square&logo=mailgun&logoColor=white)&nbsp;
-![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=flat-square&logo=Stripe&logoColor=white)&nbsp;
-![Mapbox](https://img.shields.io/badge/Mapbox-0078D4?style=flat-square&logo=mapbox&logoColor=white)&nbsp;
-![NGINX](https://img.shields.io/badge/nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white)&nbsp;
-![Gunicorn](https://img.shields.io/badge/-Gunicorn-05122A?style=flat-square&logo=gunicorn&color=EBEDF0)&nbsp;
-![PM2](https://img.shields.io/badge/-PM2-05122A?style=flat-square&logo=pm2&color=white&logoColor=EA4C89)&nbsp;
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)&nbsp;
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)&nbsp;
-![Render](https://img.shields.io/badge/-Render-05122A?style=flat-square&logo=render&color=white)&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)&nbsp;
-![Shell](https://img.shields.io/badge/Shell_script-%23121011.svg?style=flat-square&logo=gnu-bash&logoColor=white)&nbsp;
-![Bash](https://img.shields.io/badge/-GNU%20Bash-05122A?style=flat-square&logo=gnubash&color=white&logoColor=black)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat-square&logo=visual-studio-code&logoColor=white)&nbsp;
-![JetBrain](https://img.shields.io/badge/-JetBrains-05122A?style=flat-square&logo=jetbrains&color=white&logoColor=black)&nbsp;
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)&nbsp;
-
-</div>
-
-#### Connect with me on
-
-<p align="center">
-    <a href="mailto:trqminh24@gmail.com" target="blank"><img src="https://img.icons8.com/color/344/gmail--v1.png" alt="Gmail" title="Gmail" height="30"></a>
-    <a href="https://www.linkedin.com/in/tranmiq/" target="blank"><img src="https://img.icons8.com/color/32/000000/linkedin.png" alt="LinkedIn" title="LinkedIn" height="30"></a>
-    <a href="https://www.instagram.com/minhtran.ig/" target="blank"><img src="https://img.icons8.com/color/344/instagram-new--v2.png" alt="Instagram" title="Instagram" height="30"></a>
-    <a href="https://www.facebook.com/minhtran.venus.dev/" target="blank"><img src="https://img.icons8.com/fluency/344/facebook-new.png" alt="Facebook" title="Facebook" height="30"></a>
-    <a href="https://github.com/minhtran241" target="blank"><img src="https://img.icons8.com/color/344/github--v1.png" alt="GitHub" title="GitHub" height="30"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/coral-dark.svg">
+    <img align="right" src="assets/coral.svg" width="152" hspace="8" alt="">
+  </picture>
+  <b>A coral classifier, on videos it has never seen?</b><br>
+  Better than before. <b>91.0%</b> on 27 species, up from 82.1% for our earlier model, by training only a 23M-parameter head on two frozen encoders.<br>
+  <sub>IEEE OCEANS 2026 · <a href="https://github.com/imtiendat0311/coral-dinov3">Code</a></sub>
+  <br clear="right">
 </p>
 
-## My Github metrics
-
-<p align="left">
-  <a href="https://github.com/minhtran241">
-
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.classic.svg" />
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.plugin.isocalendar.halfyear.svg" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://github.com/minhtran241">
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.plugin.notable.svg" />
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.plugin.languages.recent.svg" />
-
-  </a>
-</p>
-<p align="left">
-  <a href="https://github.com/minhtran241">
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.plugin.repositories.pinned.svg" />
-  <img width="49.5%" src="https://github.com/minhtran241/minhtran241/blob/output/metrics.plugin.habits.charts.svg" />
-
-  </a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/compression-dark.svg">
+    <img align="right" src="assets/compression.svg" width="152" hspace="8" alt="">
+  </picture>
+  <b>A small document model, without a pretrained start?</b><br>
+  No. F1 drops from <b>0.95 to 0.33</b>, even with a teacher. With that start, INT8 cuts memory by 43.6% and keeps 99.9% of F1.<br>
+  <sub>ACM MLCI 2026 · <a href="https://doi.org/10.1145/3815970.3815979">Paper</a></sub>
+  <br clear="right">
 </p>
 
-<!-- ![Snake animation](https://github.com/minhtran241/minhtran241/blob/output2/github-contribution-grid-snake.svg) -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/allocation-dark.svg">
+    <img align="right" src="assets/allocation.svg" width="152" hspace="8" alt="">
+  </picture>
+  <b>Smarter data placement, on real devices?</b><br>
+  Yes. It cuts total latency by <b>13–20%</b> on a Raspberry Pi testbed, and by about 20% in larger simulations.<br>
+  <sub>IEEE SoutheastCon 2026 · <a href="https://doi.org/10.1109/SoutheastCon63549.2026.11476452">Paper</a> · <a href="https://github.com/minhtran241/edge-data-placement">Code</a></sub>
+  <br clear="right">
+</p>
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/prototype-dark.svg">
+    <img align="right" src="assets/prototype.svg" width="152" hspace="8" alt="">
+  </picture>
+  <b>AI workloads, split across three small servers?</b><br>
+  Yes. OCR, sequence alignment and sentiment analysis finish in <b>33–35%</b> of the time one server needs.<br>
+  <sub>IEEE AIIoT 2025 · <a href="https://doi.org/10.1109/AIIoT65859.2025.11105362">Paper</a> · <a href="https://github.com/minhtran241/edge-computing-models">Code</a></sub>
+  <br clear="right">
+</p>
 
-Credit: [Minh Tran](https://minhtran241.github.io)
+## At work
 
-More information: [Insights](https://metrics.lecoq.io/insights/minhtran241)
+Most of my code is in private repositories. This is what it does.
 
-Last Edited on: 02/24/2023
+- **Command safety.** Which shell commands an agent may run without asking. Clear cases need no model call, and it fails closed.
+- **Loop guard.** Failures are grouped by error signature, so changing the input can't hide a loop.
+- **Subagents.** A child never gets more permission than its parent, and reports back data, not instructions.
+- **Agent evaluation.** Five harnesses on SWE-bench Verified, one model, exact McNemar tests.
+- **RAG ingestion.** A parser for each PDF page, and separate reviewers who check it against the page image.

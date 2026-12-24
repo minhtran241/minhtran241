@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+<title>Two frozen encoders feed one trained head, which picks one of 27 species (Fig. 1)</title>
+<path fill="#fff1ec" d="M0 0h320v200H0z"/>
+<g fill="#fff1ec" stroke="#1d1011" stroke-width="4"><path d="M34 62h44v44H34z"/><path d="M26 74h44v44H26z"/><path d="M18 86h44v44H18z"/></g>
+<path fill="none" stroke="#1d1011" stroke-width="4" d="M78 90l28-36M78 108l28 38M174 54l24 32M174 146l24-32M232 100h14"/>
+<path fill="#dcc4bd" d="M106 30l68 10v28l-68 10zM106 122l68 10v28l-68 10z"/>
+<path fill="#ff7a5c" d="M198 66h34v68h-34z"/>
+<circle cx="262" cy="32" r="5" fill="#dcc4bd"/><circle cx="279" cy="32" r="5" fill="#dcc4bd"/><circle cx="296" cy="32" r="5" fill="#dcc4bd"/><circle cx="262" cy="49" r="5" fill="#dcc4bd"/><circle cx="279" cy="49" r="5" fill="#dcc4bd"/><circle cx="296" cy="49" r="5" fill="#dcc4bd"/><circle cx="262" cy="66" r="5" fill="#dcc4bd"/><circle cx="279" cy="66" r="5" fill="#dcc4bd"/><circle cx="296" cy="66" r="5" fill="#dcc4bd"/><circle cx="262" cy="83" r="5" fill="#dcc4bd"/><circle cx="279" cy="83" r="5" fill="#ff7a5c"/><circle cx="296" cy="83" r="5" fill="#dcc4bd"/><circle cx="262" cy="100" r="5" fill="#dcc4bd"/><circle cx="279" cy="100" r="5" fill="#dcc4bd"/><circle cx="296" cy="100" r="5" fill="#dcc4bd"/><circle cx="262" cy="117" r="5" fill="#dcc4bd"/><circle cx="279" cy="117" r="5" fill="#dcc4bd"/><circle cx="296" cy="117" r="5" fill="#dcc4bd"/><circle cx="262" cy="134" r="5" fill="#dcc4bd"/><circle cx="279" cy="134" r="5" fill="#dcc4bd"/><circle cx="296" cy="134" r="5" fill="#dcc4bd"/><circle cx="262" cy="151" r="5" fill="#dcc4bd"/><circle cx="279" cy="151" r="5" fill="#dcc4bd"/><circle cx="296" cy="151" r="5" fill="#dcc4bd"/><circle cx="262" cy="168" r="5" fill="#dcc4bd"/><circle cx="279" cy="168" r="5" fill="#dcc4bd"/><circle cx="296" cy="168" r="5" fill="#dcc4bd"/>
+</svg>
