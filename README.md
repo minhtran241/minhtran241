@@ -1,33 +1,30 @@
-# I study whether machine learning holds up outside the benchmark.
+# I build AI agents, and the checks that keep them safe to use.
 
-I work on coding agents: what they may run, how they share work, when they are stuck, and how to measure them fairly. My papers range from model compression to computer vision and edge computing, and I am open to other problems in machine learning.
+[Website](https://minhtran241.github.io) · [LinkedIn](https://www.linkedin.com/in/tranmiq) · [Google Scholar](https://scholar.google.com/citations?user=EiLVS6UAAAAJ)
 
-[Website](https://minhtran241.github.io) · [Google Scholar](https://scholar.google.com/citations?user=EiLVS6UAAAAJ) · [LinkedIn](https://www.linkedin.com/in/tranmiq) · [ORCID](https://orcid.org/0009-0008-9607-0834)
+## In production code
 
-## Does it hold up?
+Most of this is in private repositories, so here is how each part works.
 
-**A coral classifier, on videos it has never seen?**<br>
-Better than before. **91.0%** on 27 species, up from 82.1% for our earlier model, by training only a 23M-parameter head on two frozen encoders.<br>
-<sub>IEEE OCEANS 2026 · [Code](https://github.com/imtiendat0311/coral-dinov3)</sub>
+**[Vita Code](https://suite.vita.day/code)**, a coding agent for the terminal and VS Code
 
-**A small document model, without a pretrained start?**<br>
-No. F1 drops from **0.95 to 0.33**, even with a teacher. With that start, INT8 cuts memory by 43.6% and keeps 99.9% of F1.<br>
-<sub>ACM MLCI 2026 · [Paper](https://doi.org/10.1145/3815970.3815979)</sub>
+- **Command safety.** Decides which Bash and PowerShell commands may run without asking. The syntax tree settles clear cases with no model call. Models judge only what is left, and anything still unclear is not run automatically.
+- **Subagents.** Agents work in parallel and message each other. A child never gets more permission than its parent, and every write rechecks the file under a lock, so two agents can't silently overwrite each other.
+- **Loop guard.** Groups failures by error signature, so changing the input can't hide a loop. A model is called only when failures repeat.
 
-**Smarter data placement, on real devices?**<br>
-Yes. It cuts total latency by **13–20%** on a Raspberry Pi testbed, and by about 20% in larger simulations.<br>
-<sub>IEEE SoutheastCon 2026 · [Paper](https://doi.org/10.1109/SoutheastCon63549.2026.11476452) · [Code](https://github.com/minhtran241/edge-data-placement)</sub>
+**Retrieval and tools**
 
-**AI workloads, split across three small servers?**<br>
-Yes. OCR, sequence alignment and sentiment analysis finish in **33–35%** of the time one server needs.<br>
-<sub>IEEE AIIoT 2025 · [Paper](https://doi.org/10.1109/AIIoT65859.2025.11105362) · [Code](https://github.com/minhtran241/edge-computing-models)</sub>
+- **RAG ingestion.** Turns PDF, Office, HTML and scanned files into Markdown. A vision model picks a parser for each PDF page, then separate reviewers check tables, missing text and layout against the page image.
+- **Code sandbox.** An MCP server that runs agent-written code in short-lived KVM microVMs.
+- **Agent memory.** Long-term memory on Qdrant that only adds and links facts, so a contradiction shows up instead of being overwritten.
 
-## At work
+**LLM products**
 
-Most of my code is in private repositories. This is what it does.
+- **[MindMeter AI](https://mindmeter.ai).** Spoken exams run by an agent that asks, transcribes and scores against the instructor's rubric. I built the agent and the FastAPI backend.
+- **[Eli Review](https://elireview.com) summaries.** A Flask service that takes jobs from AWS SQS and turns peer reviews into a summary or a list of themes.
 
-- **Command safety.** Which shell commands an agent may run without asking. Clear cases need no model call, and it fails closed.
-- **Loop guard.** Failures are grouped by error signature, so changing the input can't hide a loop.
-- **Subagents.** A child never gets more permission than its parent, and reports back data, not instructions.
-- **Agent evaluation.** Five harnesses on SWE-bench Verified, one model, exact McNemar tests.
-- **RAG ingestion.** A parser for each PDF page, and separate reviewers who check it against the page image.
+## Code you can read
+
+- **[edge-computing-models](https://github.com/minhtran241/edge-computing-models).** An IoT, edge and cloud pipeline over WebSockets on Raspberry Pis. It runs the same jobs on one server or split across several, and times both.
+- **[edge-data-placement](https://github.com/minhtran241/edge-data-placement).** Decides which edge server should hold each file. The same algorithm runs on simulated bandwidth or on read times measured on real devices.
+- **[minhtran241.github.io](https://github.com/minhtran241/minhtran241.github.io).** My website. Its dot grid is a small wave simulation, with tests for the physics.
