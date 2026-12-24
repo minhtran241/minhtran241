@@ -22,9 +22,3 @@ Most of the code is in private repositories, so here is how each part works.
 
 - **[MindMeter AI](https://mindmeter.ai).** Spoken exams run by an agent that asks, transcribes and scores against the instructor's rubric. I built the agent and the FastAPI backend.
 - **[Eli Review](https://elireview.com) summaries.** A Flask service that takes jobs from AWS SQS and turns peer reviews into a summary or a list of themes.
-
-## Code you can read
-
-- **[edge-computing-models](https://github.com/minhtran241/edge-computing-models).** An IoT, edge and cloud pipeline over WebSockets on Raspberry Pis. It runs the same jobs on one server or split across several, and times both.
-- **[edge-data-placement](https://github.com/minhtran241/edge-data-placement).** Decides which edge server should hold each file. The same algorithm runs on simulated bandwidth or on read times measured on real devices.
-- **[minhtran241.github.io](https://github.com/minhtran241/minhtran241.github.io).** My website. Its dot grid is a small wave simulation, with tests for the physics.
