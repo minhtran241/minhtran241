@@ -2,15 +2,15 @@
 
 [Website](https://minhtran241.github.io) · [LinkedIn](https://www.linkedin.com/in/tranmiq) · [Google Scholar](https://scholar.google.com/citations?user=EiLVS6UAAAAJ)
 
-## In production code
+## What I have built
 
-Most of this is in private repositories, so here is how each part works.
+Most of the code is in private repositories, so here is how each part works.
 
-**[Vita Code](https://suite.vita.day/code)**, a coding agent for the terminal and VS Code
+**Coding agents**
 
-- **Command safety.** Decides which Bash and PowerShell commands may run without asking. The syntax tree settles clear cases with no model call. Models judge only what is left, and anything still unclear is not run automatically.
+- **Command safety.** I lead this on [Vita Code](https://suite.vita.day/code), a coding agent for the terminal and VS Code. It decides which Bash and PowerShell commands may run without asking. The syntax tree settles clear cases with no model call. Models judge only what is left, and anything still unclear is not run automatically.
 - **Subagents.** Agents work in parallel and message each other. A child never gets more permission than its parent, and every write rechecks the file under a lock, so two agents can't silently overwrite each other.
-- **Loop guard.** Groups failures by error signature, so changing the input can't hide a loop. A model is called only when failures repeat.
+- **Loop guard.** Adapted from [TokenEconomizer](https://arxiv.org/abs/2610.22732). It groups failures by error signature, so changing the input can't hide a loop. A model is called only when failures repeat.
 
 **Retrieval and tools**
 
